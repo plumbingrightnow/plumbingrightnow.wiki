@@ -16,7 +16,7 @@
 
 > Water quality cannot be overlooked when discussing heating systems since impurities can affect both performance and health standards. Professionals skilled in modern water heater installations often include comprehensive water filtration services that remove contaminants from household supplies ensuring that every drop of water consumed or used within the home meets high purity standards.
 
-> **5: Specialized Services for Well Water Systems **
+>**5: Specialized Services for Well Water Systems**
 
 > For homes that rely on well water rather than municipal supplies, specialized services are required to ensure safety and compatibility with household appliances including water heaters. An experienced water heater installation company from Fredericksburg understands the intricacies involved in integrating well-water systems with modern heating technologies. These professionals install equipment designed to handle potentially hard or mineral-rich well water, ensuring longevity for both your plumbing fixtures and appliances.
 
@@ -29,6 +29,6 @@
 
 **Phone:** 540-573-2153
 
-**Secondary Phone: **540-479-2219
+**Secondary Phone:** 540-479-2219
 
 **Company Email:** rightnowplumber@gmail.com
